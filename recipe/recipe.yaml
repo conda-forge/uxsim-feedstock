@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: uxsim
-  version: "1.15.1"
+  version: "1.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/uxsim-${{ version }}.tar.gz
-  sha256: 9abfd3b6bd9c2a106dd4de59049f7825d06bfb6fa2d9f8f1de57bc61bd6dd01a
+  sha256: 2fbde3b031f04ca8b697750aded47bc81f261d2841dfb73f2766db16900815de
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
