@@ -26,7 +26,7 @@ requirements:
       else: make
   host:
     - python
-    - scikit-build-core >=0.9
+    - scikit-build-core >=0.10
     - nanobind
     - pip
   run:
